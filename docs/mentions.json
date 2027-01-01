@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31 02:23 UTC",
+ "updated": "2027-01-01 02:34 UTC",
  "status": {
   "hn": "ok, 0 new",
   "bluesky": "unavailable (HTTPError)",
-  "google_news": "unavailable (HTTPError)"
+  "google_news": "ok, 0 new"
  },
  "mentions": [
   {
